@@ -6,7 +6,8 @@ The  MMU  Generator  is  a  Unity  package,  which  helps  to  easily  develop  
 
 ## Setup
 
-To install please create an empty project and import the provide MMU Generator package. After having imported the package, you should have the following files in your Assets folder.
+To install please create an empty project and import the provided MMU Generator package. 
+After having imported the package, you should have the following files in your Assets folder.
 
 ![image](uploads/816fb21d3c5423a9afc08132d91ed9d9/image.png)
 
