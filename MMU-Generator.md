@@ -95,3 +95,10 @@ Please check the Unity Version of your current project (it should be 2018.4.1f1)
 <details><summary>There are a lot of error messages after clicking the "Setup" method</summary>
 Please check, whether the MMU name qualifies for a class name, or whether it contains wrong characters (e.g. white space). 
 </details>
+
+<details><summary>After the target engine was restarted, there is an error during MMU initialization</summary>
+After restarting the target engine, the MMUs are not loading anymore and the MMU Adapter throws the error
+```ArgumentException: An item with the same key has already been added. Key: 1```
+
+This is a known bug, which can be solved by restarting the MMU Generator. 
+</details>
