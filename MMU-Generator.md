@@ -10,7 +10,7 @@ There are two options for installing the MMU Generator. One is to clone the tool
 <summary>Cloning the Repository</summary>
 Use a git client to clone the repository or download it from the [Github page](https://github.com/Daimler/MOSIM_Tools). Open the Unity Hub and add the Unity Project (aka the folder "MMUGenerator") from the repository.
 
-![image](uploads/AddProjectUnity.png)
+![image](uploads/MMUGenerator/AddProjectUnity.png)
 
 
 ***
@@ -21,7 +21,7 @@ Use a git client to clone the repository or download it from the [Github page](h
 <summary>Including the Unity Package</summary>
 Create or open a new Unity project with version 2018.4.1f1. Download the released [Unity Package](Path/To/Download). Once the Unity project was loaded, open the import dialog from the menu in "Assets" - "Import Package" - "Custom Package". Afterwards, select the downloaded package and import all Assets. 
 
-![image](uploads/ImportPackage.png)
+![image](uploads/MMUGenerator/ImportPackage.png)
 
 
 ***
@@ -30,11 +30,11 @@ Create or open a new Unity project with version 2018.4.1f1. Download the release
 
 Ensure, that the "API Compatibility Level" is set to ".Net 4.x" in the player settings. To open the player settings, select "File" - "Build Settings" from the Unity menu and click on "Player Settings" in the build settings dialog. 
 
-![image](uploads/API_Compatibility.png)
+![image](uploads/MMUGenerator/API_Compatibility.png)
 
 Once the installation is complete, there should be a menu item "MMI" in the Unity menu and no new error messages should appear. 
 
-![image](uploads/MMI_Menu.png)
+![image](uploads/MMUGenerator/MMI_Menu.png)
 
 
 
@@ -53,15 +53,15 @@ In order for a simple MMU replaying a motion capture take, we assume that the mo
 <br />
 Inside the Unity project which includes the MMU Generator, the MMU creation process can be started from the MMI - Menu ("MMI" -> "MMU Creator", see above). If the default scene was not yet opened, the dialogue will first ask to open it. Click on "Open default scene", if required. 
 
-![image](uploads/MMU_Creator_Start.png)
+![image](uploads/MMUGenerator/MMU_Creator_Start.png)
 
 Please enter the MMU information in the Setup MMU dialog. The name is used to generate class files, hence only use valid class names (e.g. no white-spaces, no special characters, no leading number) to ensure an error-free experience. To create an MMU replaying motion capture recordings select the "Should the MMU play MoCap recordings?" toggle and choose a FBX file. Afterwards, press the "Setup" button. 
 
-![image](MMU_Creator_MoCapSelection.png)
+![image](uploads/MMUGenerator/MMU_Creator_MoCapSelection.png)
 
 After the animation was imported, it will be displayed on the reference character. A new folder with the MMU content will be created. In addition, a simple Animator graph will be created to replay the motion-capture animations. If the FBX file contained more than a single animation, the specific animation can be replaced in the Animator. The source code required to run the MMU will be included in the Scrips folder and can be adapted before exporting as well. 
 
-![image](MMU_Creator_MoCap_Overview.png)
+![image](uploads/MMUGenerator/MMU_Creator_MoCap_Overview.png)
 
 </details>
 
