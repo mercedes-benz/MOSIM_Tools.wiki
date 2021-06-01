@@ -69,6 +69,21 @@ After the animation was imported, it will be displayed on the reference characte
 ## Integrating Complex Animations
 
 
+## Testing a MMU
+
+In order to test a MMU, three components are required: 
+
+1. there has to be a running version of the MMI Environment installed and started (see [Core Documentation](https://github.com/Daimler/MOSIM_Core/wiki/New-Home)). 
+2. there has to be a target engine running that is using the MMU / motion type (see [Core Documentation](https://github.com/Daimler/MOSIM_Core/wiki/New-Home)). 
+3. there has to be an executable implementation of the MMU linked to an Adapter
+
+To link your implementation to an adapter inside the MMU Generator, simply add the MMU Adapter component to the avatar. Inside the component, the system specifics for the MMI Framework can be adapted (e.g. port and IP address, if required). 
+
+![image](uploads/MMUGenerator/MMU_Adapter.png)
+
+## Exporting a MMU
+In order to export the MMU, click on the "Export as zip file" button in the Setup MMU Dialog in the MMU Generator project. Do not forget to remove the MMU Adapter component before starting to export. 
+
 # Known Issues
 
 The following issues are known:
