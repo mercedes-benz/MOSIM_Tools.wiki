@@ -25,6 +25,7 @@ Create or open a new Unity project with version 2018.4.1f1. Download the release
 ![image](uploads/MMUGenerator/ImportPackage.png)
 
 </details>
+
 ***
 
 
