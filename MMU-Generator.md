@@ -105,6 +105,11 @@ To link your implementation to an adapter inside the MMU Generator, simply add t
 ## Exporting a MMU
 In order to export the MMU, click on the "Export as zip file" button in the Setup MMU Dialog in the MMU Generator project. Do not forget to remove the MMU Adapter component before starting to export. The exported MMU can be integrated into the MMI Framework to be automatically loaded and utilized after exporting. Please be aware, that the source code is not exported and hence should be backed up separately. 
 
+## Restarting the Creation Process
+Next to the export option in the `Setup MMU` dialogue of the MMU Creator, there is a button for creating a new MMU (see above). 
+
+<span style="color:red">**Once clicked on the "Create a new MMU" Button, it will permanently delete your current status of the MMU development**</span>. Please consider to backup your state to a separate folder, before (e.g. copying it to a "Sandbox" folder). 
+
 # Known Issues
 
 The following issues are known:
