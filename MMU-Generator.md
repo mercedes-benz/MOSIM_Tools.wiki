@@ -38,6 +38,7 @@ Once the installation is complete, there should be a menu item "MMI" in the Unit
 
 ![image](uploads/MMUGenerator/MMI_Menu.png)
 
+In order to compile and deploy the MMU, you need to copy the UnityEngine.dll to the dependencies folder. We are not allowed to publish UnityEngine.dlls in Github, hence, they have to be copied on the local machine. You will be able to find the UnityEngine.dll in your Unity installation folder in `Editor\Data\Managed\UnityEngine.dll`. In Windows using the Unity Hub, for example, the full path is `C:\Program Files\Unity\Hub\Editor\2018.4.1f1\Editor\Data\Managed\UnityEngine.dll`. Please copy the UnityEngine.dll to your MMUGenerator folder in `Assets\MMUGenerator\Dependencies` and rename the file there to `UnityEngine.dllx`. 
 
 
 # Usage
@@ -70,6 +71,12 @@ After the animation was imported, it will be displayed on the reference characte
 
 ## Integrating Complex Animations
 
+It is possible to use the MMU Generator in order to integrate a more complex animator into the MOSIM Framework. In this example, we assume that the Unity animator was already set up and the blend trees can be controlled in a meaningful manner, for example blending different wave animations together to wave in a particular direction. 
+
+<details><summary>Creating a complex MMU</summary>
+<br />
+
+</details>
 
 ## Testing a MMU
 
