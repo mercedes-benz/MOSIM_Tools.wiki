@@ -8,6 +8,7 @@ There are two options for installing the MMU Generator. One is to clone the tool
 
 <details>
 <summary>Cloning the Repository</summary>
+<br />
 Use a git client to clone the repository or download it from the [Github page](https://github.com/Daimler/MOSIM_Tools). Open the Unity Hub and add the Unity Project (aka the folder "MMUGenerator") from the repository.
 
 ![image](uploads/MMUGenerator/AddProjectUnity.png)
@@ -19,6 +20,7 @@ Use a git client to clone the repository or download it from the [Github page](h
 
 <details>
 <summary>Including the Unity Package</summary>
+<br />
 Create or open a new Unity project with version 2018.4.1f1. Download the released [Unity Package](Path/To/Download). Once the Unity project was loaded, open the import dialog from the menu in "Assets" - "Import Package" - "Custom Package". Afterwards, select the downloaded package and import all Assets. 
 
 ![image](uploads/MMUGenerator/ImportPackage.png)
