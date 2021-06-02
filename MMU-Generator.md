@@ -22,7 +22,7 @@ Use a git client to clone the repository or download it from the <a href="https:
 <details>
 <summary>Including the Unity Package</summary>
 <br />
-Create or open a new Unity project with version 2018.4.1f1. Download the released [Unity Package](Path/To/Download). Once the Unity project was loaded, open the import dialog from the menu in "Assets" - "Import Package" - "Custom Package". Afterwards, select the downloaded package and import all Assets. 
+Create or open a new Unity project with version 2018.4.1f1. Download the released <a href="uploads\MMUGenerator\Software\MMUGeneratorPackage.unitypackage">Unity Package</a>. Once the Unity project was loaded, open the import dialog from the menu in "Assets" - "Import Package" - "Custom Package". Afterwards, select the downloaded package and import all Assets. 
 
 ![image](uploads/MMUGenerator/ImportPackage.png)
 
