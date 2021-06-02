@@ -62,7 +62,7 @@ Please enter the MMU information in the Setup MMU dialog. The name is used to ge
 
 ![image](uploads/MMUGenerator/MMU_Creator_MoCapSelection.png)
 
-After the animation was imported, it will be displayed on the reference character. A new folder with the MMU content will be created. In addition, a simple Animator graph will be created to replay the motion-capture animations. If the FBX file contained more than a single animation, the specific animation can be replaced in the Animator. The source code required to run the MMU will be included in the Scrips folder and can be adapted before exporting as well. 
+After the animation was imported, it will be displayed on the reference character. A new folder with the MMU content will be created. In addition, a simple Animator graph will be created to replay the motion-capture animations. If the FBX file contained more than a single animation, the specific animation can be replaced in the Animator. The source code required to run the MMU will be included in the Scrips folder and can be adapted before exporting, as well. For more information about MMU development in Unity, please consider the respective Wiki article on [MMU Development in Unity](https://github.com/Daimler/MOSIM_Core/wiki/MMUs-in-Unity). 
 
 ![image](uploads/MMUGenerator/MMU_Creator_MoCap_Overview.png)
 
@@ -75,6 +75,17 @@ It is possible to use the MMU Generator in order to integrate a more complex ani
 
 <details><summary>Creating a complex MMU</summary>
 <br />
+Inside the Unity project which includes the MMU Generator, the MMU creation process can be started from the MMI - Menu ("MMI" -> "MMU Creator", see above). If the default scene was not yet opened, the dialogue will first ask to open it. Click on "Open default scene", if required. 
+
+![image](uploads/MMUGenerator/MMU_Creator_Start.png)
+
+Please enter the MMU information in the Setup MMU dialog. The name is used to generate class files, hence only use valid class names (e.g. no white-spaces, no special characters, no leading number) to ensure an error-free experience. To create an MMU replaying motion capture recordings **do not select** the "Should the MMU play MoCap recordings?" toggle. Afterwards, press the "Setup" button. 
+
+![image](uploads/MMUGenerator/MMUCreator_Complex.png)
+
+After pressing the Setup button, a new folder for the MMU (in this example named `ComplexWave`) will be created. The folder contains the reference character, a description file and a script in the name of the MMU (in this example named `ComplexWave.cs`). The reference avatar will be added to the scene and should contain the MMU script as a component. 
+
+The MMU Script will not be complete and must be finished, before testing and/or exporting the MMU, as it is not functional as is. For more information about MMU development in Unity, please consider the respective Wiki article on [MMU Development in Unity](https://github.com/Daimler/MOSIM_Core/wiki/MMUs-in-Unity). 
 
 </details>
 
