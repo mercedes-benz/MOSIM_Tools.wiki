@@ -108,7 +108,7 @@ In order to export the MMU, click on the "Export as zip file" button in the Setu
 ## Restarting the Creation Process
 Next to the export option in the `Setup MMU` dialogue of the MMU Creator, there is a button for creating a new MMU (see above). 
 
-<span style="color:red">**Once clicked on the "Create a new MMU" Button, it will permanently delete your current status of the MMU development**</span>. Please consider to backup your state to a separate folder, before (e.g. copying it to a "Sandbox" folder). 
+**Once clicked on the "Create a new MMU" Button, it will permanently delete your current status of the MMU development**. Please consider to backup your state to a separate folder, before (e.g. copying it to a "Sandbox" folder). 
 
 # Known Issues
 
