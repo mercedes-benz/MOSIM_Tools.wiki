@@ -24,10 +24,9 @@ Create or open a new Unity project with version 2018.4.1f1. Download the release
 
 ![image](uploads/MMUGenerator/ImportPackage.png)
 
-
+</details>
 ***
 
-</details>
 
 Ensure, that the "API Compatibility Level" is set to ".Net 4.x" in the player settings. To open the player settings, select "File" - "Build Settings" from the Unity menu and click on "Player Settings" in the build settings dialog. 
 
