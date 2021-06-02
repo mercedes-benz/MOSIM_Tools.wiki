@@ -13,11 +13,9 @@ Use a git client to clone the repository or download it from the <a href="https:
 <br />
 
 ![image](uploads/MMUGenerator/AddProjectUnity.png)
-
-
-***
-
 </details>
+
+*** 
 
 <details>
 <summary>Including the Unity Package</summary>
