@@ -18,7 +18,7 @@ Use a git client to clone the repository or download it from the <a href="https:
 *** 
 
 <details>
-<summary>Including the Unity Package</summary>
+<summary>Including the Unity Package (click here)</summary>
 <br />
 Create or open a new Unity project with version 2018.4.1f1. Download the released <a href="./uploads/MMUGenerator/Software/MMUGeneratorPackage.unitypackage">Unity Package</a>. Once the Unity project was loaded, open the import dialog from the menu in "Assets" - "Import Package" - "Custom Package". Afterwards, select the downloaded package and import all Assets. 
 
@@ -51,7 +51,7 @@ The second pipeline assists Unity developers in integrating existing animations 
 In order for a simple MMU replaying a motion capture take, we assume that the motion capture data was preprocessed (e.g. denoised, cut, and cleaned) and is available in a *.fbx file format. 
 
 <details>
-<summary>Creating Motion Capture Replay MMUs</summary>
+<summary>Creating Motion Capture Replay MMUs (click here)</summary>
 <br />
 Inside the Unity project which includes the MMU Generator, the MMU creation process can be started from the MMI - Menu ("MMI" -> "MMU Creator", see above). If the default scene was not yet opened, the dialogue will first ask to open it. Click on "Open default scene", if required. 
 
@@ -72,7 +72,7 @@ After the animation was imported, it will be displayed on the reference characte
 
 It is possible to use the MMU Generator in order to integrate a more complex animator into the MOSIM Framework. In this example, we assume that the Unity animator was already set up and the blend trees can be controlled in a meaningful manner, for example blending different wave animations together to wave in a particular direction. 
 
-<details><summary>Creating a complex MMU</summary>
+<details><summary>Creating a complex MMU (click here)</summary>
 <br />
 Inside the Unity project which includes the MMU Generator, the MMU creation process can be started from the MMI - Menu ("MMI" -> "MMU Creator", see above). If the default scene was not yet opened, the dialogue will first ask to open it. Click on "Open default scene", if required. 
 
