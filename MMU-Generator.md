@@ -6,28 +6,18 @@ The MMU Generator is a Unity package, which helps to easily develop and deploy M
 
 There are two options for installing the MMU Generator. One is to clone the tools repository and load the Unity project, the other approach is by importing the released Unity package in an existing project. Both approaches require Unity version 2018.4.1f1 to be already installed on the system. We recommend using the Unity Hub for easier installation. 
 
-<details>
-<summary>Cloning the Repository (click here)</summary>
-<br />
+## Cloning the Repository
+
 Use a git client to clone the repository or download it from the <a href="https://www.github.com/Daimler/MOSIM_Tools">Github page</a>. Open the Unity Hub and add the Unity Project (aka the folder "MMUGenerator") from the repository. 
-<br />
+
 
 ![image](uploads/MMUGenerator/AddProjectUnity.png)
-</details>
 
-*** 
+## Including the Unity Package (click here)
 
-<details>
-<summary>Including the Unity Package (click here)</summary>
-<br />
 Create or open a new Unity project with version 2018.4.1f1. Download the released <a href="./uploads/MMUGenerator/Software/MMUGeneratorPackage.unitypackage">Unity Package</a>. Once the Unity project was loaded, open the import dialog from the menu in "Assets" - "Import Package" - "Custom Package". Afterwards, select the downloaded package and import all Assets. 
 
 ![image](uploads/MMUGenerator/ImportPackage.png)
-
-</details>
-
-***
-
 
 Ensure, that the "API Compatibility Level" is set to ".Net 4.x" in the player settings. To open the player settings, select "File" - "Build Settings" from the Unity menu and click on "Player Settings" in the build settings dialog. 
 
