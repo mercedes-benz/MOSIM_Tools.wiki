@@ -94,15 +94,15 @@ Next to the export option in the `Setup MMU` dialogue of the MMU Creator, there 
 
 The following issues are known:
 
-## Multiple error messages during installation of the MMU Generator
+### Multiple error messages during installation of the MMU Generator
 
 Please check the Unity Version of your current project (it should be 2018.4.1f1) and check the API compatibility level (it should be .Net 4x, see above). 
 
 
-## There are a lot of error messages after clicking the "Setup" method
+### There are a lot of error messages after clicking the "Setup" method
 Please check, whether the MMU name qualifies for a class name, or whether it contains wrong characters (e.g. white space). 
 
-## After the target engine was restarted, there is an error during MMU initialization
+### After the target engine was restarted, there is an error during MMU initialization
 
 After restarting the target engine, the MMUs are not loading anymore and the MMU Adapter throws the error
 
