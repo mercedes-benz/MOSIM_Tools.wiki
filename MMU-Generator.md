@@ -13,7 +13,7 @@ Use a git client to clone the repository or download it from the <a href="https:
 
 ![image](uploads/MMUGenerator/AddProjectUnity.png)
 
-## Including the Unity Package (click here)
+## Including the Unity Package
 
 Create or open a new Unity project with version 2018.4.1f1. Download the released <a href="./uploads/MMUGenerator/Software/MMUGeneratorPackage.unitypackage">Unity Package</a>. Once the Unity project was loaded, open the import dialog from the menu in "Assets" - "Import Package" - "Custom Package". Afterwards, select the downloaded package and import all Assets. 
 
@@ -42,9 +42,6 @@ The second pipeline assists Unity developers in integrating existing animations 
 
 In order for a simple MMU replaying a motion capture take, we assume that the motion capture data was preprocessed (e.g. denoised, cut, and cleaned) and is available in a *.fbx file format. 
 
-<details>
-<summary>Creating Motion Capture Replay MMUs (click here)</summary>
-<br />
 Inside the Unity project which includes the MMU Generator, the MMU creation process can be started from the MMI - Menu ("MMI" -> "MMU Creator", see above). If the default scene was not yet opened, the dialogue will first ask to open it. Click on "Open default scene", if required. 
 
 ![image](uploads/MMUGenerator/MMU_Creator_Start.png)
@@ -57,15 +54,10 @@ After the animation was imported, it will be displayed on the reference characte
 
 ![image](uploads/MMUGenerator/MMU_Creator_MoCap_Overview.png)
 
-</details>
-
-
 ## Integrating Complex Animations
 
 It is possible to use the MMU Generator in order to integrate a more complex animator into the MOSIM Framework. In this example, we assume that the Unity animator was already set up and the blend trees can be controlled in a meaningful manner, for example blending different wave animations together to wave in a particular direction. 
 
-<details><summary>Creating a complex MMU (click here)</summary>
-<br />
 Inside the Unity project which includes the MMU Generator, the MMU creation process can be started from the MMI - Menu ("MMI" -> "MMU Creator", see above). If the default scene was not yet opened, the dialogue will first ask to open it. Click on "Open default scene", if required. 
 
 ![image](uploads/MMUGenerator/MMU_Creator_Start.png)
@@ -77,8 +69,6 @@ Please enter the MMU information in the Setup MMU dialog. The name is used to ge
 After pressing the Setup button, a new folder for the MMU (in this example named `ComplexWave`) will be created. The folder contains the reference character, a description file and a script in the name of the MMU (in this example named `ComplexWave.cs`). The reference avatar will be added to the scene and should contain the MMU script as a component. 
 
 The MMU Script will not be complete and must be finished, before testing and/or exporting the MMU, as it is not functional as is. For more information about MMU development in Unity, please consider the respective Wiki article on [MMU Development in Unity](https://github.com/Daimler/MOSIM_Core/wiki/MMUs-in-Unity). 
-
-</details>
 
 ## Testing a MMU
 
@@ -104,15 +94,15 @@ Next to the export option in the `Setup MMU` dialogue of the MMU Creator, there 
 
 The following issues are known:
 
-<details><summary>Multiple error messages during installation of the MMU Generator</summary>
+## Multiple error messages during installation of the MMU Generator
+
 Please check the Unity Version of your current project (it should be 2018.4.1f1) and check the API compatibility level (it should be .Net 4x, see above). 
-</details> 
 
-<details><summary>There are a lot of error messages after clicking the "Setup" method</summary>
+
+## There are a lot of error messages after clicking the "Setup" method
 Please check, whether the MMU name qualifies for a class name, or whether it contains wrong characters (e.g. white space). 
-</details>
 
-<details><summary>After the target engine was restarted, there is an error during MMU initialization</summary>
+## After the target engine was restarted, there is an error during MMU initialization
 
 After restarting the target engine, the MMUs are not loading anymore and the MMU Adapter throws the error
 
@@ -121,4 +111,3 @@ ArgumentException: An item with the same key has already been added. Key: 1
 ```
 
 This is a known bug, which can be solved by restarting the MMU Generator. 
-</details>
