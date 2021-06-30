@@ -58,6 +58,8 @@ After the animation was imported, it will be displayed on the reference characte
 
 It is possible to use the MMU Generator in order to integrate a more complex animator into the MOSIM Framework. In this example, we assume that the Unity animator was already set up and the blend trees can be controlled in a meaningful manner, for example blending different wave animations together to wave in a particular direction. 
 
+For more information on Unity Animation Controllers, please consult our **[Introduction to Unity Animators](https://github.com/Daimler/MOSIM_Core/wiki/Introduction-to-Unity-Animators)**. 
+
 Inside the Unity project which includes the MMU Generator, the MMU creation process can be started from the MMI - Menu ("MMI" -> "MMU Creator", see above). If the default scene was not yet opened, the dialogue will first ask to open it. Click on "Open default scene", if required. 
 
 ![image](uploads/MMUGenerator/MMU_Creator_Start.png)
